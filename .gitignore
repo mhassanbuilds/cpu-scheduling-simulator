@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# IDEs
+.vscode/
+.vs/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tempCodeRunnerFile.py
+
+# Generated outputs
+results/
+data/
+
+# Python cache
+.pytest_cache/
