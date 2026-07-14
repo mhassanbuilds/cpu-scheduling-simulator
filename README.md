@@ -134,6 +134,15 @@ cpu-scheduling-simulator/
 │   ├── banner.png
 │   └── project-architecture.png
 │
+├── screenshots/
+│   ├── 01-dashboard-overview.png
+│   ├── 02-process-visualization.png
+│   ├── 03-gantt-chart.png
+│   ├── 04-process-table.png
+│   ├── 05-event-log.png
+│   ├── 06-statistics.png
+│   └── 07-simulation-complete.png
+│
 ├── Modules/
 │   ├── __init__.py
 │   ├── dashboard.py
